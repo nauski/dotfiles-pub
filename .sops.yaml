@@ -1,0 +1,10 @@
+keys:
+  - &nauski age148wr89xmqg554fzy5llms9ylz7cyygvcrc35n7c8lz4hyj8lx50s62l0aa
+      #  - &hosts:
+    #    - &nixos age1mdnv0exeqpqse2rk444k9wlw5zjswqpnwrxt6cgszzdjgrzxl4asfy9cdk
+creation_rules:
+  - path_regex: secrets/secrets.yaml$
+    key_groups:
+      - age:
+        - *nauski
+          #        - *nixos
